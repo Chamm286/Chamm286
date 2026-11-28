@@ -122,6 +122,14 @@ I build complete systems: from database schema and APIs to polished interfaces a
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chamm286&bg_color=0D1117&color=22D3EE&line=FBBF24&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%"/>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chamm286/Chamm286/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chamm286/Chamm286/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Chamm286/Chamm286/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
 </div>
 
 <img src="assets/section-projects.svg" alt="04 Featured projects" width="100%"/>
