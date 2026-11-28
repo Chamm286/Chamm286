@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="UDP Multicast Chat project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0718"/><stop offset="1" stop-color="#120b26"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.28"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#a78bfa" stroke-opacity="0.055"/></pattern>
+  </defs>
+  <rect width="600" height="320" rx="18" fill="url(#bg)" stroke="#2d2350"/>
+  <rect width="600" height="320" rx="18" fill="url(#grid)"/>
+  <ellipse cx="462" cy="140" rx="175" ry="150" fill="url(#glow)"/>
+  <rect x="24" y="22" width="118" height="26" rx="13" fill="#1b1436" stroke="#4c3a86"/>
+  <text x="83" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#c4b5fd">NETWORKING · JAVA</text>
+
+  <!-- network links -->
+  <g stroke="#22d3ee" stroke-width="1.6" opacity="0.55" fill="none">
+    <path d="M462 96 390 176 462 236 534 176Z"/>
+    <path d="M390 176 534 176M462 96 462 236"/>
+  </g>
+  <!-- nodes -->
+  <g>
+    <circle cx="462" cy="96" r="20" fill="#0d1b2a" stroke="#22d3ee" stroke-width="2.2"/>
+    <circle cx="390" cy="176" r="20" fill="#0d1b2a" stroke="#a78bfa" stroke-width="2.2"/>
+    <circle cx="534" cy="176" r="20" fill="#0d1b2a" stroke="#a78bfa" stroke-width="2.2"/>
+    <circle cx="462" cy="236" r="20" fill="#0d1b2a" stroke="#34d399" stroke-width="2.2"/>
+    <circle cx="462" cy="96" r="5" fill="#22d3ee"/>
+    <circle cx="390" cy="176" r="5" fill="#a78bfa"/>
+    <circle cx="534" cy="176" r="5" fill="#a78bfa"/>
+    <circle cx="462" cy="236" r="5" fill="#34d399"/>
+  </g>
+  <!-- chat bubbles -->
+  <g>
+    <rect x="384" y="86" width="62" height="30" rx="10" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-width="1.4"/>
+    <path d="M398 116l-4 8 12-8Z" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-width="1.4"/>
+    <path d="M396 98h30M396 105h20" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+    <rect x="488" y="196" width="62" height="30" rx="10" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-width="1.4"/>
+    <path d="M538 226l4 8-12-8Z" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-width="1.4"/>
+    <path d="M500 208h30M500 215h18" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- signal waves -->
+  <g fill="none" stroke="#fbbf24" stroke-width="1.6" opacity="0.8">
+    <path d="M446 68a22 22 0 0 1 32 0"/>
+    <path d="M438 58a34 34 0 0 1 48 0"/>
+  </g>
+
+  <text x="24" y="206" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#f3efff">UDP Multicast Chat</text>
+  <text x="24" y="232" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#a99cc4">LAN messaging over unicast · broadcast · multicast</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">
+    <rect x="24" y="256" width="48" height="24" rx="12" fill="#1b1436" stroke="#4c3a86"/><text x="48" y="272" text-anchor="middle" fill="#c4b5fd">Java</text>
+    <rect x="80" y="256" width="66" height="24" rx="12" fill="#1b1436" stroke="#4c3a86"/><text x="113" y="272" text-anchor="middle" fill="#e9e2ff">JavaFX</text>
+    <rect x="154" y="256" width="48" height="24" rx="12" fill="#1b1436" stroke="#4c3a86"/><text x="178" y="272" text-anchor="middle" fill="#c4b5fd">UDP</text>
+    <rect x="210" y="256" width="62" height="24" rx="12" fill="#1b1436" stroke="#4c3a86"/><text x="241" y="272" text-anchor="middle" fill="#e9e2ff">Socket</text>
+  </g>
+  <rect x="24" y="300" width="552" height="2" rx="1" fill="url(#accent)" opacity="0.55"/>
+</svg>

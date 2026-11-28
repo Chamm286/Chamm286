@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="Java FTP Client Server project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06131f"/><stop offset="1" stop-color="#071d2b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.26"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#38bdf8" stroke-opacity="0.055"/></pattern>
+  </defs>
+  <rect width="600" height="320" rx="18" fill="url(#bg)" stroke="#1e3a5f"/>
+  <rect width="600" height="320" rx="18" fill="url(#grid)"/>
+  <ellipse cx="462" cy="140" rx="175" ry="150" fill="url(#glow)"/>
+  <rect x="24" y="22" width="126" height="26" rx="13" fill="#0a2237" stroke="#1d6f96"/>
+  <text x="87" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#67e8f9">TCP/IP · FILE TRANSFER</text>
+
+  <!-- server rack -->
+  <g transform="translate(462 130)">
+    <rect x="-56" y="-70" width="112" height="140" rx="10" fill="#0a1620" stroke="#38bdf8" stroke-width="2.2"/>
+    <path d="M-56 -24h112M-56 24h112" stroke="#38bdf8" stroke-width="1.4" opacity="0.6"/>
+    <circle cx="-38" cy="-47" r="4" fill="#34d399"/><circle cx="-24" cy="-47" r="4" fill="#fbbf24"/><circle cx="-10" cy="-47" r="4" fill="#ef4444"/>
+    <circle cx="-38" cy="0" r="4" fill="#34d399"/><circle cx="-24" cy="0" r="4" fill="#34d399"/><circle cx="-10" cy="0" r="4" fill="#fbbf24"/>
+    <path d="M-38 47h56M-38 55h36" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <!-- folder -->
+  <g transform="translate(396 214)">
+    <path d="M-34 -22h22l6 7h40v37h-68Z" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-width="2"/>
+    <path d="M-26 -8h52" stroke="#fbbf24" stroke-width="1.6" opacity="0.7"/>
+  </g>
+  <!-- arrows -->
+  <g stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M398 98h70" stroke="#22d3ee"/>
+    <path d="M462 92l8 6-8 6" stroke="#22d3ee"/>
+    <path d="M532 180h-70" stroke="#fbbf24"/>
+    <path d="M468 174l-8 6 8 6" stroke="#fbbf24"/>
+  </g>
+
+  <text x="24" y="206" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#eaf6ff">Java FTP Server</text>
+  <text x="24" y="232" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#7d9aad">FileZilla-inspired client–server over TCP/IP</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">
+    <rect x="24" y="256" width="48" height="24" rx="12" fill="#0a2237" stroke="#1d6f96"/><text x="48" y="272" text-anchor="middle" fill="#67e8f9">Java</text>
+    <rect x="80" y="256" width="66" height="24" rx="12" fill="#0a2237" stroke="#1d6f96"/><text x="113" y="272" text-anchor="middle" fill="#9fd8ee">JavaFX</text>
+    <rect x="154" y="256" width="62" height="24" rx="12" fill="#0a2237" stroke="#1d6f96"/><text x="185" y="272" text-anchor="middle" fill="#67e8f9">TCP/IP</text>
+    <rect x="224" y="256" width="58" height="24" rx="12" fill="#0a2237" stroke="#1d6f96"/><text x="253" y="272" text-anchor="middle" fill="#9fd8ee">MySQL</text>
+  </g>
+  <rect x="24" y="300" width="552" height="2" rx="1" fill="url(#accent)" opacity="0.55"/>
+</svg>

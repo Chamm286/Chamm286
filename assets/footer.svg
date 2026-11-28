@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Footer quote">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06101d"/><stop offset="1" stop-color="#081a2a"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.7"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#38bdf8" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="1200" height="150" rx="16" fill="url(#bg)" stroke="#1e3a5f"/>
+  <rect width="1200" height="150" rx="16" fill="url(#grid)"/>
+  <ellipse cx="210" cy="75" rx="260" ry="120" fill="url(#glow)"/>
+  <text x="42" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#22d3ee" opacity="0.35">“</text>
+  <text x="88" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#d9f7ff">First, solve the problem. Then, write the code.</text>
+  <text x="88" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#6f8fa3">THANKS FOR STOPPING BY — EXPLORE THE REPOS, LEAVE A STAR IF SOMETHING HELPS.</text>
+  <path d="M820 40h330" stroke="url(#line)" stroke-width="1.2"/>
+  <text x="1150" y="78" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#eaf6ff">Nguyễn Thị Bích Trâm</text>
+  <text x="1150" y="100" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#38bdf8">CHAMNEE · 24IT277 · VKU</text>
+  <circle cx="1112" cy="94" r="2.5" fill="#fbbf24"/>
+</svg>
